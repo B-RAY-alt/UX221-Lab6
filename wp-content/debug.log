@@ -1,1 +1,5 @@
 [20-Mar-2026 19:54:51 UTC] PHP Warning:  Undefined array key "host" in /workspaces/UX221-Lab6/.wordpress/wp-includes/pluggable.php on line 1721
+[20-Mar-2026 20:48:29 UTC] PHP Fatal error:  Out of memory (allocated 35651584 bytes) (tried to allocate 4096 bytes) in /workspaces/UX221-Lab6/.wordpress/wp-includes/class-wp-theme-json.php on line 4322
+[20-Mar-2026 20:48:29 UTC] PHP Fatal error:  Out of memory (allocated 35651584 bytes) (tried to allocate 4096 bytes) in /workspaces/UX221-Lab6/.wordpress/wp-includes/class-wp-fatal-error-handler.php on line 76
+[20-Mar-2026 20:49:13 UTC] PHP Fatal error:  Out of memory (allocated 31457280 bytes) (tried to allocate 12288 bytes) in /workspaces/UX221-Lab6/.wordpress/wp-admin/includes/template.php on line 2791
+[20-Mar-2026 20:49:13 UTC] PHP Fatal error:  Out of memory (allocated 31457280 bytes) (tried to allocate 8192 bytes) in /workspaces/UX221-Lab6/.wordpress/wp-includes/functions.php on line 655
